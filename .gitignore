@@ -1,0 +1,4 @@
+skin_model.pth
+__pycache__/
+*.pyc
+.env
